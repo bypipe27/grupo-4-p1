@@ -1,0 +1,2195 @@
+{
+ "n": 581071,
+ "prevalencia": 0.3843936455269666,
+ "municipios": 1046,
+ "nulos": {
+  "EDAD": 21,
+  "ESTRATO": 23504
+ },
+ "duplicados_pct": 3.520051766479484,
+ "edad": {
+  "count": 581050.0,
+  "mean": 23.06293678072172,
+  "std": 18.790670243970126,
+  "min": 0.00045662100456621003,
+  "25%": 9.0,
+  "50%": 17.0,
+  "75%": 32.0,
+  "max": 100.0
+ },
+ "tasa_ANO": {
+  "2022.0": {
+   "casos": 63076,
+   "hospitalizados_pct": 52.8
+  },
+  "2023.0": {
+   "casos": 113314,
+   "hospitalizados_pct": 44.6
+  },
+  "2024.0": {
+   "casos": 292384,
+   "hospitalizados_pct": 33.6
+  },
+  "2025.0": {
+   "casos": 112297,
+   "hospitalizados_pct": 36.8
+  }
+ },
+ "tasa_SEXO": {
+  "F": {
+   "casos": 285520,
+   "hospitalizados_pct": 38.5
+  },
+  "M": {
+   "casos": 295551,
+   "hospitalizados_pct": 38.3
+  }
+ },
+ "tasa_AREA": {
+  "1": {
+   "casos": 478348,
+   "hospitalizados_pct": 37.7
+  },
+  "2": {
+   "casos": 38876,
+   "hospitalizados_pct": 41.7
+  },
+  "3": {
+   "casos": 63847,
+   "hospitalizados_pct": 42.1
+  }
+ },
+ "tasa_TIP_SS": {
+  "C": {
+   "casos": 251661,
+   "hospitalizados_pct": 32.2
+  },
+  "E": {
+   "casos": 2774,
+   "hospitalizados_pct": 36.6
+  },
+  "I": {
+   "casos": 1861,
+   "hospitalizados_pct": 41.1
+  },
+  "N": {
+   "casos": 6816,
+   "hospitalizados_pct": 42.2
+  },
+  "P": {
+   "casos": 24074,
+   "hospitalizados_pct": 39.4
+  },
+  "S": {
+   "casos": 293885,
+   "hospitalizados_pct": 43.6
+  }
+ },
+ "tasa_PER_ETN": {
+  "1": {
+   "casos": 8850,
+   "hospitalizados_pct": 48.0
+  },
+  "2": {
+   "casos": 324,
+   "hospitalizados_pct": 40.4
+  },
+  "3": {
+   "casos": 583,
+   "hospitalizados_pct": 28.6
+  },
+  "4": {
+   "casos": 198,
+   "hospitalizados_pct": 29.8
+  },
+  "5": {
+   "casos": 19723,
+   "hospitalizados_pct": 29.8
+  },
+  "6": {
+   "casos": 551393,
+   "hospitalizados_pct": 38.6
+  }
+ },
+ "tasa_TIP_CAS": {
+  "2": {
+   "casos": 351239,
+   "hospitalizados_pct": 35.6
+  },
+  "3": {
+   "casos": 227006,
+   "hospitalizados_pct": 43.0
+  },
+  "5": {
+   "casos": 2826,
+   "hospitalizados_pct": 28.7
+  }
+ },
+ "tasa_GP_MIGRANT": {
+  "0.0": {
+   "casos": 574955,
+   "hospitalizados_pct": 38.3
+  },
+  "1.0": {
+   "casos": 6116,
+   "hospitalizados_pct": 48.6
+  }
+ },
+ "tasa_GP_DESPLAZ": {
+  "0.0": {
+   "casos": 578841,
+   "hospitalizados_pct": 38.5
+  },
+  "1.0": {
+   "casos": 2230,
+   "hospitalizados_pct": 27.0
+  }
+ },
+ "tasa_GP_GESTAN": {
+  "0.0": {
+   "casos": 578151,
+   "hospitalizados_pct": 38.3
+  },
+  "1.0": {
+   "casos": 2920,
+   "hospitalizados_pct": 74.5
+  }
+ },
+ "tasa_ESTRATO": {
+  "0.0": {
+   "casos": 23504,
+   "hospitalizados_pct": 33.5
+  },
+  "1.0": {
+   "casos": 261574,
+   "hospitalizados_pct": 41.9
+  },
+  "2.0": {
+   "casos": 202288,
+   "hospitalizados_pct": 38.2
+  },
+  "3.0": {
+   "casos": 72868,
+   "hospitalizados_pct": 32.0
+  },
+  "4.0": {
+   "casos": 14617,
+   "hospitalizados_pct": 25.9
+  },
+  "5.0": {
+   "casos": 4378,
+   "hospitalizados_pct": 24.7
+  },
+  "6.0": {
+   "casos": 1842,
+   "hospitalizados_pct": 28.1
+  }
+ },
+ "pico_2024": {
+  "semana": 21,
+  "casos": 8821
+ },
+ "pico_2022": {
+  "semana": 49,
+  "casos": 1729
+ },
+ "por_edad": {
+  "<1": {
+   "casos": 8580,
+   "tasa": 0.486013986013986
+  },
+  "1-4": {
+   "casos": 41869,
+   "tasa": 0.36528218968688053
+  },
+  "5-12": {
+   "casos": 160573,
+   "tasa": 0.39839823631619264
+  },
+  "13-17": {
+   "casos": 95151,
+   "tasa": 0.4440205567991929
+  },
+  "18-29": {
+   "casos": 112394,
+   "tasa": 0.3751445806715661
+  },
+  "30-49": {
+   "casos": 95566,
+   "tasa": 0.30880229370278134
+  },
+  "50-69": {
+   "casos": 49105,
+   "tasa": 0.3566031972304246
+  },
+  "70+": {
+   "casos": 17812,
+   "tasa": 0.476027397260274
+  }
+ },
+ "corr_edad": {
+  "pearson": -0.027526631601127467,
+  "spearman": -0.03794494779187905
+ },
+ "corr_ano": {
+  "pearson": -0.10840481193924954,
+  "spearman": -0.10093310450860903
+ },
+ "corr_edad_estrato": 0.1193426872020327,
+ "por_departamento": {
+  "VAUPES": {
+   "casos": 485,
+   "tasa": 0.177319587628866
+  },
+  "CHOCO": {
+   "casos": 5284,
+   "tasa": 0.17789553368660105
+  },
+  "VICHADA": {
+   "casos": 1404,
+   "tasa": 0.1794871794871795
+  },
+  "QUINDIO": {
+   "casos": 7667,
+   "tasa": 0.25003260727794446
+  },
+  "GUAVIARE": {
+   "casos": 2831,
+   "tasa": 0.26986930413281524
+  },
+  "VALLE": {
+   "casos": 114398,
+   "tasa": 0.2766481931502299
+  },
+  "ANTIOQUIA": {
+   "casos": 31083,
+   "tasa": 0.28018531029823374
+  },
+  "BOYACA": {
+   "casos": 2895,
+   "tasa": 0.3005181347150259
+  },
+  "SAN ANDRES": {
+   "casos": 841,
+   "tasa": 0.30202140309155767
+  },
+  "CAUCA": {
+   "casos": 11959,
+   "tasa": 0.31666527301613845
+  },
+  "HUILA": {
+   "casos": 27179,
+   "tasa": 0.32723794105743403
+  },
+  "RISARALDA": {
+   "casos": 10372,
+   "tasa": 0.3289625915927497
+  },
+  "GUAINIA": {
+   "casos": 478,
+   "tasa": 0.34309623430962344
+  },
+  "CALDAS": {
+   "casos": 3210,
+   "tasa": 0.3448598130841122
+  },
+  "META": {
+   "casos": 35202,
+   "tasa": 0.3454633259473894
+  },
+  "SANTANDER": {
+   "casos": 51132,
+   "tasa": 0.3528710005476023
+  },
+  "BOLIVAR": {
+   "casos": 38121,
+   "tasa": 0.3558930773064715
+  },
+  "PUTUMAYO": {
+   "casos": 9138,
+   "tasa": 0.3651783760122565
+  },
+  "NARIÑO": {
+   "casos": 6585,
+   "tasa": 0.37646165527714504
+  },
+  "ARAUCA": {
+   "casos": 6978,
+   "tasa": 0.381914588707366
+  },
+  "CASANARE": {
+   "casos": 9199,
+   "tasa": 0.3953690618545494
+  },
+  "AMAZONAS": {
+   "casos": 2011,
+   "tasa": 0.40775733465937347
+  },
+  "TOLIMA": {
+   "casos": 43806,
+   "tasa": 0.4304889741131352
+  },
+  "CUNDINAMARCA": {
+   "casos": 20908,
+   "tasa": 0.4555194184044385
+  },
+  "NORTE SANTANDER": {
+   "casos": 22987,
+   "tasa": 0.46008613564188455
+  },
+  "ATLANTICO": {
+   "casos": 31548,
+   "tasa": 0.4806326866996323
+  },
+  "CORDOBA": {
+   "casos": 22437,
+   "tasa": 0.48682979007888755
+  },
+  "CAQUETA": {
+   "casos": 7121,
+   "tasa": 0.4910827131020924
+  },
+  "MAGDALENA": {
+   "casos": 10385,
+   "tasa": 0.5064034665382764
+  },
+  "EXTERIOR": {
+   "casos": 1101,
+   "tasa": 0.5831062670299727
+  },
+  "GUAJIRA": {
+   "casos": 10538,
+   "tasa": 0.6267792750047447
+  },
+  "SUCRE": {
+   "casos": 16569,
+   "tasa": 0.632446134347275
+  },
+  "CESAR": {
+   "casos": 15219,
+   "tasa": 0.8095801301005322
+  }
+ },
+ "municipios_500": {
+  "n": 209,
+  "0.1": 0.1516029595944191,
+  "0.25": 0.25810635538262,
+  "0.5": 0.38808373590982287,
+  "0.75": 0.5226480836236934,
+  "0.9": 0.6356826431164081
+ },
+ "n_train": 464856,
+ "n_test": 116215,
+ "busquedas": {
+  "Regresión Logística": {
+   "combinaciones": 8,
+   "minutos": 1.3425151769833368,
+   "mejores": {
+    "C": "10",
+    "escala": "SplineTransformer(knots='quantile', n_knots=6)"
+   },
+   "rango_auc": [
+    0.7191350633513467,
+    0.7230020709468047
+   ],
+   "grilla": [
+    {
+     "C": "10.0",
+     "escala": "SplineTransformer(knots='quantile', n_knots=6)",
+     "mean_test_roc_auc": 0.7230020709,
+     "std_test_roc_auc": 0.0010856628,
+     "mean_train_roc_auc": 0.7261202692,
+     "mean_fit_time": 4.9725299358
+    },
+    {
+     "C": "0.1",
+     "escala": "SplineTransformer(knots='quantile', n_knots=6)",
+     "mean_test_roc_auc": 0.7230012654,
+     "std_test_roc_auc": 0.0010917574,
+     "mean_train_roc_auc": 0.7260881394,
+     "mean_fit_time": 4.0950119495
+    },
+    {
+     "C": "1.0",
+     "escala": "SplineTransformer(knots='quantile', n_knots=6)",
+     "mean_test_roc_auc": 0.7229915819,
+     "std_test_roc_auc": 0.0010746049,
+     "mean_train_roc_auc": 0.7260939967,
+     "mean_fit_time": 5.2795514107
+    },
+    {
+     "C": "0.01",
+     "escala": "SplineTransformer(knots='quantile', n_knots=6)",
+     "mean_test_roc_auc": 0.7228502851,
+     "std_test_roc_auc": 0.001169193,
+     "mean_train_roc_auc": 0.7259400732,
+     "mean_fit_time": 3.4959079742
+    },
+    {
+     "C": "10.0",
+     "escala": "StandardScaler()",
+     "mean_test_roc_auc": 0.7191844608,
+     "std_test_roc_auc": 0.0012778368,
+     "mean_train_roc_auc": 0.722303433,
+     "mean_fit_time": 3.9272759914
+    },
+    {
+     "C": "1.0",
+     "escala": "StandardScaler()",
+     "mean_test_roc_auc": 0.7191842314,
+     "std_test_roc_auc": 0.0012768717,
+     "mean_train_roc_auc": 0.7223011284,
+     "mean_fit_time": 3.6670228958
+    },
+    {
+     "C": "0.1",
+     "escala": "StandardScaler()",
+     "mean_test_roc_auc": 0.719179777,
+     "std_test_roc_auc": 0.0012811777,
+     "mean_train_roc_auc": 0.7222970052,
+     "mean_fit_time": 3.6965950012
+    },
+    {
+     "C": "0.01",
+     "escala": "StandardScaler()",
+     "mean_test_roc_auc": 0.7191350634,
+     "std_test_roc_auc": 0.0013303092,
+     "mean_train_roc_auc": 0.7222580186,
+     "mean_fit_time": 3.8845755577
+    }
+   ],
+   "auc_entrenamiento": 0.7261202692078637,
+   "ajuste_s": 4.972529935836792
+  },
+  "Árbol de Decisión": {
+   "combinaciones": 12,
+   "minutos": 1.320735189716667,
+   "mejores": {
+    "max_depth": "15",
+    "min_samples_leaf": "100"
+   },
+   "rango_auc": [
+    0.7124689622402045,
+    0.738936514604974
+   ],
+   "grilla": [
+    {
+     "max_depth": "15",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7389365146,
+     "std_test_roc_auc": 0.0016641968,
+     "mean_train_roc_auc": 0.7563905991,
+     "mean_fit_time": 3.2187152863
+    },
+    {
+     "max_depth": null,
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7376993945,
+     "std_test_roc_auc": 0.0015134548,
+     "mean_train_roc_auc": 0.7600555011,
+     "mean_fit_time": 3.513012743
+    },
+    {
+     "max_depth": null,
+     "min_samples_leaf": "500",
+     "mean_test_roc_auc": 0.7344852999,
+     "std_test_roc_auc": 0.0013588608,
+     "mean_train_roc_auc": 0.7416895575,
+     "mean_fit_time": 2.9404405117
+    },
+    {
+     "max_depth": "15",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7344480902,
+     "std_test_roc_auc": 0.0013686595,
+     "mean_train_roc_auc": 0.7663098072,
+     "mean_fit_time": 3.4352761269
+    },
+    {
+     "max_depth": "15",
+     "min_samples_leaf": "500",
+     "mean_test_roc_auc": 0.7343691732,
+     "std_test_roc_auc": 0.0013513844,
+     "mean_train_roc_auc": 0.7414692917,
+     "mean_fit_time": 3.0925505161
+    },
+    {
+     "max_depth": "10",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7342053538,
+     "std_test_roc_auc": 0.0016609228,
+     "mean_train_roc_auc": 0.7420504207,
+     "mean_fit_time": 3.0319164276
+    },
+    {
+     "max_depth": "10",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7341244933,
+     "std_test_roc_auc": 0.0018735181,
+     "mean_train_roc_auc": 0.7438575381,
+     "mean_fit_time": 2.9120316982
+    },
+    {
+     "max_depth": "10",
+     "min_samples_leaf": "500",
+     "mean_test_roc_auc": 0.7317781077,
+     "std_test_roc_auc": 0.0014377125,
+     "mean_train_roc_auc": 0.7372136974,
+     "mean_fit_time": 3.0606684685
+    },
+    {
+     "max_depth": null,
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7157711519,
+     "std_test_roc_auc": 0.0013995389,
+     "mean_train_roc_auc": 0.7852131178,
+     "mean_fit_time": 3.9818232059
+    },
+    {
+     "max_depth": "5",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7126562762,
+     "std_test_roc_auc": 0.001611377,
+     "mean_train_roc_auc": 0.7160851951,
+     "mean_fit_time": 2.388831234
+    },
+    {
+     "max_depth": "5",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7126519834,
+     "std_test_roc_auc": 0.0016095275,
+     "mean_train_roc_auc": 0.7160740245,
+     "mean_fit_time": 2.3022408962
+    },
+    {
+     "max_depth": "5",
+     "min_samples_leaf": "500",
+     "mean_test_roc_auc": 0.7124689622,
+     "std_test_roc_auc": 0.0016432366,
+     "mean_train_roc_auc": 0.7159183233,
+     "mean_fit_time": 2.249382019
+    }
+   ],
+   "auc_entrenamiento": 0.7563905991053284,
+   "ajuste_s": 3.218715286254883
+  },
+  "Random Forest": {
+   "combinaciones": 12,
+   "minutos": 24.768039720883333,
+   "mejores": {
+    "max_depth": "25",
+    "max_features": "0.4",
+    "min_samples_leaf": "10"
+   },
+   "rango_auc": [
+    0.738288796460213,
+    0.7620312903257123
+   ],
+   "grilla": [
+    {
+     "max_depth": "25",
+     "max_features": "0.4",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.7620312903,
+     "std_test_roc_auc": 0.0014868516,
+     "mean_train_roc_auc": 0.829845102,
+     "mean_fit_time": 25.8055456638
+    },
+    {
+     "max_depth": null,
+     "max_features": "0.4",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.76130482,
+     "std_test_roc_auc": 0.0014837298,
+     "mean_train_roc_auc": 0.8372969187,
+     "mean_fit_time": 27.2477045059
+    },
+    {
+     "max_depth": "15",
+     "max_features": "0.4",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.7561947723,
+     "std_test_roc_auc": 0.0016437343,
+     "mean_train_roc_auc": 0.7825361882,
+     "mean_fit_time": 25.0935287952
+    },
+    {
+     "max_depth": null,
+     "max_features": "sqrt",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.7559978846,
+     "std_test_roc_auc": 0.001900665,
+     "mean_train_roc_auc": 0.788603608,
+     "mean_fit_time": 14.4593664646
+    },
+    {
+     "max_depth": null,
+     "max_features": "0.4",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7557501227,
+     "std_test_roc_auc": 0.0016799252,
+     "mean_train_roc_auc": 0.7789202235,
+     "mean_fit_time": 26.0395674229
+    },
+    {
+     "max_depth": "25",
+     "max_features": "0.4",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7557035265,
+     "std_test_roc_auc": 0.0016390947,
+     "mean_train_roc_auc": 0.7785981116,
+     "mean_fit_time": 209.01658144
+    },
+    {
+     "max_depth": "25",
+     "max_features": "sqrt",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.7540793448,
+     "std_test_roc_auc": 0.0017312252,
+     "mean_train_roc_auc": 0.7805206958,
+     "mean_fit_time": 15.1176933289
+    },
+    {
+     "max_depth": "15",
+     "max_features": "0.4",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.751915992,
+     "std_test_roc_auc": 0.0016210848,
+     "mean_train_roc_auc": 0.7667071717,
+     "mean_fit_time": 25.5520830631
+    },
+    {
+     "max_depth": null,
+     "max_features": "sqrt",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7449200232,
+     "std_test_roc_auc": 0.001854654,
+     "mean_train_roc_auc": 0.7555173627,
+     "mean_fit_time": 14.612028265
+    },
+    {
+     "max_depth": "25",
+     "max_features": "sqrt",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7446758019,
+     "std_test_roc_auc": 0.0016281867,
+     "mean_train_roc_auc": 0.754887209,
+     "mean_fit_time": 14.2421617985
+    },
+    {
+     "max_depth": "15",
+     "max_features": "sqrt",
+     "min_samples_leaf": "10",
+     "mean_test_roc_auc": 0.7427833595,
+     "std_test_roc_auc": 0.0017535139,
+     "mean_train_roc_auc": 0.7540498335,
+     "mean_fit_time": 13.9212700844
+    },
+    {
+     "max_depth": "15",
+     "max_features": "sqrt",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7382887965,
+     "std_test_roc_auc": 0.0015778558,
+     "mean_train_roc_auc": 0.7450228732,
+     "mean_fit_time": 13.9471829414
+    }
+   ],
+   "auc_entrenamiento": 0.8298451020398299,
+   "ajuste_s": 25.80554566383362
+  },
+  "HistGradientBoosting": {
+   "combinaciones": 25,
+   "minutos": 43.361855005733325,
+   "mejores": {
+    "l2_regularization": "1",
+    "learning_rate": "0.0482667607828291",
+    "max_iter": "800",
+    "max_leaf_nodes": "255",
+    "min_samples_leaf": "50"
+   },
+   "rango_auc": [
+    0.7429725540263611,
+    0.7625283079534857
+   ],
+   "grilla": [
+    {
+     "l2_regularization": "1",
+     "learning_rate": "0.0482667607828291",
+     "max_iter": "800",
+     "max_leaf_nodes": "255",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.762528308,
+     "std_test_roc_auc": 0.001564231,
+     "mean_train_roc_auc": 0.8280751574,
+     "mean_fit_time": 33.3134002209
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.04030685101059539",
+     "max_iter": "800",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.762357382,
+     "std_test_roc_auc": 0.0016725926,
+     "mean_train_roc_auc": 0.8000324997,
+     "mean_fit_time": 25.175778532
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.0455875904753014",
+     "max_iter": "400",
+     "max_leaf_nodes": "255",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7622750898,
+     "std_test_roc_auc": 0.0014508955,
+     "mean_train_roc_auc": 0.8002664068,
+     "mean_fit_time": 20.2922469616
+    },
+    {
+     "l2_regularization": "1",
+     "learning_rate": "0.08178571400096163",
+     "max_iter": "400",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7620469729,
+     "std_test_roc_auc": 0.0016543092,
+     "mean_train_roc_auc": 0.7995482912,
+     "mean_fit_time": 12.8088021278
+    },
+    {
+     "l2_regularization": "50",
+     "learning_rate": "0.08695411021388597",
+     "max_iter": "200",
+     "max_leaf_nodes": "255",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7618413196,
+     "std_test_roc_auc": 0.0016297447,
+     "mean_train_roc_auc": 0.7898973905,
+     "mean_fit_time": 12.2207505703
+    },
+    {
+     "l2_regularization": "1",
+     "learning_rate": "0.026055614206180563",
+     "max_iter": "800",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7615497557,
+     "std_test_roc_auc": 0.0015932098,
+     "mean_train_roc_auc": 0.7872799866,
+     "mean_fit_time": 28.8882200718
+    },
+    {
+     "l2_regularization": "50",
+     "learning_rate": "0.25401164843545776",
+     "max_iter": "400",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7612568207,
+     "std_test_roc_auc": 0.0016396185,
+     "mean_train_roc_auc": 0.8120283496,
+     "mean_fit_time": 11.5329983711
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.19987245039640547",
+     "max_iter": "800",
+     "max_leaf_nodes": "31",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7607693971,
+     "std_test_roc_auc": 0.0013100032,
+     "mean_train_roc_auc": 0.7937347516,
+     "mean_fit_time": 13.905361557
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.10068858772001629",
+     "max_iter": "400",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7602575317,
+     "std_test_roc_auc": 0.0014766482,
+     "mean_train_roc_auc": 0.7848745312,
+     "mean_fit_time": 9.9778688908
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.17291681994535932",
+     "max_iter": "600",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7599207561,
+     "std_test_roc_auc": 0.0012664408,
+     "mean_train_roc_auc": 0.7994328074,
+     "mean_fit_time": 13.7579675198
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.2866812213933528",
+     "max_iter": "200",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7593570383,
+     "std_test_roc_auc": 0.0015380458,
+     "mean_train_roc_auc": 0.7881191278,
+     "mean_fit_time": 5.1413271427
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.03425608848498747",
+     "max_iter": "800",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7589378335,
+     "std_test_roc_auc": 0.0016723842,
+     "mean_train_roc_auc": 0.7774732273,
+     "mean_fit_time": 20.4859565735
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.06936631172296444",
+     "max_iter": "200",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7588750594,
+     "std_test_roc_auc": 0.0016077987,
+     "mean_train_roc_auc": 0.776729758,
+     "mean_fit_time": 8.9667882442
+    },
+    {
+     "l2_regularization": "50",
+     "learning_rate": "0.2794186241266358",
+     "max_iter": "600",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7587694257,
+     "std_test_roc_auc": 0.0013079792,
+     "mean_train_roc_auc": 0.8045195475,
+     "mean_fit_time": 13.9531830311
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.27333886656404544",
+     "max_iter": "400",
+     "max_leaf_nodes": "31",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7581095675,
+     "std_test_roc_auc": 0.0014026983,
+     "mean_train_roc_auc": 0.7904381658,
+     "mean_fit_time": 7.3074054718
+    },
+    {
+     "l2_regularization": "1",
+     "learning_rate": "0.2256465100244266",
+     "max_iter": "400",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "20",
+     "mean_test_roc_auc": 0.7575861198,
+     "std_test_roc_auc": 0.0017668718,
+     "mean_train_roc_auc": 0.8307821157,
+     "mean_fit_time": 10.7402078629
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.2457221814129387",
+     "max_iter": "400",
+     "max_leaf_nodes": "15",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7558319553,
+     "std_test_roc_auc": 0.0013110959,
+     "mean_train_roc_auc": 0.7695451606,
+     "mean_fit_time": 7.1295496941
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.13728814863457797",
+     "max_iter": "600",
+     "max_leaf_nodes": "15",
+     "min_samples_leaf": "100",
+     "mean_test_roc_auc": 0.7553196282,
+     "std_test_roc_auc": 0.0016652669,
+     "mean_train_roc_auc": 0.7679826471,
+     "mean_fit_time": 10.2234547615
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.18866916884450208",
+     "max_iter": "400",
+     "max_leaf_nodes": "15",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7541807396,
+     "std_test_roc_auc": 0.0009442673,
+     "mean_train_roc_auc": 0.7650945314,
+     "mean_fit_time": 8.1632114887
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.27628035240548837",
+     "max_iter": "400",
+     "max_leaf_nodes": "127",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7541372124,
+     "std_test_roc_auc": 0.0010755835,
+     "mean_train_roc_auc": 0.8367967515,
+     "mean_fit_time": 11.8682308197
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.04400905486948213",
+     "max_iter": "600",
+     "max_leaf_nodes": "31",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7535109975,
+     "std_test_roc_auc": 0.0013422456,
+     "mean_train_roc_auc": 0.763613637,
+     "mean_fit_time": 13.8787352085
+    },
+    {
+     "l2_regularization": "10",
+     "learning_rate": "0.12622161866599427",
+     "max_iter": "200",
+     "max_leaf_nodes": "31",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7528271474,
+     "std_test_roc_auc": 0.0013927139,
+     "mean_train_roc_auc": 0.7622757557,
+     "mean_fit_time": 5.3180501938
+    },
+    {
+     "l2_regularization": "50",
+     "learning_rate": "0.11655589386532593",
+     "max_iter": "200",
+     "max_leaf_nodes": "31",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.7512194511,
+     "std_test_roc_auc": 0.0013315248,
+     "mean_train_roc_auc": 0.7594429024,
+     "mean_fit_time": 5.6426478386
+    },
+    {
+     "l2_regularization": "50",
+     "learning_rate": "0.027832876780755886",
+     "max_iter": "200",
+     "max_leaf_nodes": "63",
+     "min_samples_leaf": "50",
+     "mean_test_roc_auc": 0.7481006367,
+     "std_test_roc_auc": 0.0014363788,
+     "mean_train_roc_auc": 0.7544534695,
+     "mean_fit_time": 9.210312891
+    },
+    {
+     "l2_regularization": "0",
+     "learning_rate": "0.024474191622376084",
+     "max_iter": "600",
+     "max_leaf_nodes": "15",
+     "min_samples_leaf": "200",
+     "mean_test_roc_auc": 0.742972554,
+     "std_test_roc_auc": 0.0013752091,
+     "mean_train_roc_auc": 0.7479666452,
+     "mean_fit_time": 13.6584521294
+    }
+   ],
+   "auc_entrenamiento": 0.8280751574408736,
+   "ajuste_s": 33.313400220870975
+  }
+ },
+ "cv": {
+  "Línea base (mayoritaria)": {
+   "accuracy": [
+    0.6156056929479125,
+    4.835894463493829e-06
+   ],
+   "precision": [
+    0.0,
+    0.0
+   ],
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "f1": [
+    0.0,
+    0.0
+   ],
+   "roc_auc": [
+    0.5,
+    0.0
+   ],
+   "ap": [
+    0.38439430705208755,
+    4.835894463496113e-06
+   ]
+  },
+  "Regresión Logística": {
+   "accuracy": [
+    0.665313553047763,
+    0.0018822937635646025
+   ],
+   "precision": [
+    0.55846001349269,
+    0.002436487172843993
+   ],
+   "recall": [
+    0.6177527228336703,
+    0.0018103657889490293
+   ],
+   "f1": [
+    0.5866084329830464,
+    0.001677110556096391
+   ],
+   "roc_auc": [
+    0.7230020709468047,
+    0.001085662849089581
+   ],
+   "ap": [
+    0.6245386653198943,
+    0.0009700508241899002
+   ]
+  },
+  "Árbol de Decisión": {
+   "accuracy": [
+    0.6704786002117122,
+    0.0005874980799103775
+   ],
+   "precision": [
+    0.5589004426863875,
+    0.0010627099639704248
+   ],
+   "recall": [
+    0.6773818179691888,
+    0.006833453601178683
+   ],
+   "f1": [
+    0.6124433513244456,
+    0.002343188943480123
+   ],
+   "roc_auc": [
+    0.738936514604974,
+    0.0016641967930234786
+   ],
+   "ap": [
+    0.641748518226948,
+    0.0018769984868021576
+   ]
+  },
+  "Random Forest": {
+   "accuracy": [
+    0.6903987435004645,
+    0.0012185296060054187
+   ],
+   "precision": [
+    0.582728557217245,
+    0.001199401631699278
+   ],
+   "recall": [
+    0.685261474726194,
+    0.0028610771413036295
+   ],
+   "f1": [
+    0.6298484729692824,
+    0.0018592062875226296
+   ],
+   "roc_auc": [
+    0.7620312903257123,
+    0.00148685157999038
+   ],
+   "ap": [
+    0.6705929396856088,
+    0.0016214883537560285
+   ]
+  },
+  "HistGradientBoosting": {
+   "accuracy": [
+    0.691183932244592,
+    0.0011253678468618835
+   ],
+   "precision": [
+    0.5836709341857457,
+    0.0012548234239389857
+   ],
+   "recall": [
+    0.6857819504415652,
+    0.002622984563254518
+   ],
+   "f1": [
+    0.6306177873989555,
+    0.001570821285794095
+   ],
+   "roc_auc": [
+    0.7625283079534857,
+    0.0015642309776511408
+   ],
+   "ap": [
+    0.6718122747329931,
+    0.0015204925910645972
+   ]
+  }
+ },
+ "mejor": "HistGradientBoosting",
+ "auc_por_fold": {
+  "Regresión Logística": [
+   0.7248072571771669,
+   0.7233937592180871,
+   0.7220087235127537,
+   0.7230208814437913,
+   0.7217797333822242
+  ],
+  "Árbol de Decisión": [
+   0.7403520510995159,
+   0.741058283360479,
+   0.7364181430755058,
+   0.7379367414697763,
+   0.7389173540195935
+  ],
+  "Random Forest": [
+   0.7640147486500596,
+   0.763245754405164,
+   0.761603417025877,
+   0.7615476387819804,
+   0.7597448927654809
+  ],
+  "HistGradientBoosting": [
+   0.765086497574172,
+   0.7626741156960057,
+   0.762713363823619,
+   0.7619384563500359,
+   0.7602291063235959
+  ]
+ },
+ "diferencias": {
+  "Regresión Logística": [
+   0.03952623700668105,
+   0.000842165239752731,
+   5
+  ],
+  "Árbol de Decisión": [
+   0.023591793348511626,
+   0.0018913075172101355,
+   5
+  ],
+  "Random Forest": [
+   0.000497017627773344,
+   0.0006098306311981993,
+   4
+  ]
+ },
+ "costo": {
+  "Regresión Logística": {
+   "ajuste_s": 6.066235065460205,
+   "prediccion_ms_por_mil": 1.7455549369760046,
+   "tamano_MB": 0.024332
+  },
+  "Árbol de Decisión": {
+   "ajuste_s": 2.8821091651916504,
+   "prediccion_ms_por_mil": 1.8643663124405685,
+   "tamano_MB": 0.388286
+  },
+  "Random Forest": {
+   "ajuste_s": 34.44577693939209,
+   "prediccion_ms_por_mil": 5.536354575569806,
+   "tamano_MB": 374.819911
+  },
+  "HistGradientBoosting": {
+   "ajuste_s": 34.49231028556824,
+   "prediccion_ms_por_mil": 11.079994475754887,
+   "tamano_MB": 22.93246
+  }
+ },
+ "ablacion": {
+  "Modelo completo": [
+   0.7625283079534857,
+   0.0015642309776511408
+  ],
+  "Sin municipio": [
+   0.7156783094264233,
+   0.001667579767573161
+  ],
+  "Sin municipio ni departamento": [
+   0.6378982956435726,
+   0.0012439851735382534
+  ],
+  "Sin tipo de caso": [
+   0.7412514410719189,
+   0.0023962466846473985
+  ],
+  "Sin variables sensibles": [
+   0.7461603124429789,
+   0.0016386854217154728
+  ],
+  "Sin filas repetidas": [
+   0.7590755637911357,
+   0.0012406097365242274
+  ],
+  "Municipios no vistos": [
+   0.6131728382564698,
+   0.015360338249284284
+  ]
+ },
+ "umbral": 0.43,
+ "curva_umbral": [
+  {
+   "umbral": 0.3,
+   "precision": 0.4773,
+   "recall": 0.9112,
+   "f1": 0.6265
+  },
+  {
+   "umbral": 0.35,
+   "precision": 0.4998,
+   "recall": 0.8706,
+   "f1": 0.6351
+  },
+  {
+   "umbral": 0.4,
+   "precision": 0.5247,
+   "recall": 0.8194,
+   "f1": 0.6397
+  },
+  {
+   "umbral": 0.45,
+   "precision": 0.5525,
+   "recall": 0.7578,
+   "f1": 0.639
+  },
+  {
+   "umbral": 0.5,
+   "precision": 0.5837,
+   "recall": 0.6858,
+   "f1": 0.6306
+  },
+  {
+   "umbral": 0.55,
+   "precision": 0.6175,
+   "recall": 0.6059,
+   "f1": 0.6116
+  },
+  {
+   "umbral": 0.6,
+   "precision": 0.6536,
+   "recall": 0.5175,
+   "f1": 0.5776
+  }
+ ],
+ "test": {
+  "0.50": {
+   "accuracy": 0.6892569805963086,
+   "precision": 0.5820912700696322,
+   "recall": 0.6792845630372493,
+   "f1": 0.6269433798539301,
+   "roc_auc": 0.7604976988486937,
+   "brier": 0.19697516534469175
+  },
+  "elegido": {
+   "accuracy": 0.6596394613432001,
+   "precision": 0.539620596205962,
+   "recall": 0.7800411891117478,
+   "f1": 0.6379305610222706,
+   "roc_auc": 0.7604976988486937,
+   "brier": 0.19697516534469175
+  }
+ },
+ "confusion_test": [
+  [
+   41814,
+   29729
+  ],
+  [
+   9826,
+   34846
+  ]
+ ],
+ "auc_test": {
+  "Regresión Logística": 0.7186238944235332,
+  "Árbol de Decisión": 0.7341217212521958,
+  "Random Forest": 0.7592407218158358,
+  "HistGradientBoosting": 0.7604976988486937
+ },
+ "temporal": {
+  "2023": {
+   "n_entrenamiento": 63076,
+   "n_prueba": 113314,
+   "accuracy": 0.6046384383218314,
+   "precision": 0.5438569611913773,
+   "recall": 0.7025630875804058,
+   "f1": 0.6131060331277959,
+   "roc_auc": 0.6675912577273858,
+   "brier": 0.24338015519346481
+  },
+  "2024": {
+   "n_entrenamiento": 176390,
+   "n_prueba": 292384,
+   "accuracy": 0.5701816788880376,
+   "precision": 0.41769071225617727,
+   "recall": 0.7095000509113125,
+   "f1": 0.5258232968094418,
+   "roc_auc": 0.6548007502693572,
+   "brier": 0.23708451392431928
+  },
+  "2025": {
+   "n_entrenamiento": 468774,
+   "n_prueba": 112297,
+   "accuracy": 0.6136851385166122,
+   "precision": 0.4843909928352098,
+   "recall": 0.779050062941803,
+   "f1": 0.5973604098604098,
+   "roc_auc": 0.7210493394749663,
+   "brier": 0.21808169129702704
+  }
+ },
+ "importancia": {
+  "Sexo": {
+   "media": 0.00010014909732090072,
+   "sd": 9.140303939482232e-05
+  },
+  "Migrante o desplazado": {
+   "media": 0.0004016356672326804,
+   "sd": 8.208832854393846e-05
+  },
+  "Gestante": {
+   "media": 0.002638316477533054,
+   "sd": 0.0001721773345886212
+  },
+  "Área": {
+   "media": 0.003494758323204894,
+   "sd": 0.00018255629521523564
+  },
+  "Pertenencia étnica": {
+   "media": 0.004326112815836369,
+   "sd": 0.00010266573154525499
+  },
+  "Semana": {
+   "media": 0.016520798361361777,
+   "sd": 0.00018398875530887512
+  },
+  "Estrato": {
+   "media": 0.017826819989176745,
+   "sd": 0.00032617820456284165
+  },
+  "Régimen de salud": {
+   "media": 0.018448153507937028,
+   "sd": 0.00046855374303409397
+  },
+  "Edad": {
+   "media": 0.018535991909728523,
+   "sd": 0.0003131488677522496
+  },
+  "Año": {
+   "media": 0.03196927539810457,
+   "sd": 0.0008406343279335053
+  },
+  "Tipo de caso": {
+   "media": 0.04766444191326702,
+   "sd": 0.0003277150406781514
+  },
+  "Territorio (depto. y municipio)": {
+   "media": 0.1965557604100037,
+   "sd": 0.0017288868887652895
+  }
+ },
+ "errores": {
+  "tasa_mun": {
+   "<20%": {
+    "casos": 13241,
+    "hospitalizados": 0.14666565969337664,
+    "error": 0.1545955743523903,
+    "falsos_negativos": 0.7363542739443872,
+    "falsos_positivos": 0.05460660235419064
+   },
+   "20-35%": {
+    "casos": 47283,
+    "hospitalizados": 0.2946513546094791,
+    "error": 0.3255504092379925,
+    "falsos_negativos": 0.433175423485501,
+    "falsos_positivos": 0.2805912866180924
+   },
+   "35-50%": {
+    "casos": 29816,
+    "hospitalizados": 0.4186007512744835,
+    "error": 0.444224577408103,
+    "falsos_negativos": 0.15992308308629122,
+    "falsos_positivos": 0.6489183732333429
+   },
+   "50-65%": {
+    "casos": 16986,
+    "hospitalizados": 0.5588131402331332,
+    "error": 0.4033321558930884,
+    "falsos_negativos": 0.0357142857142857,
+    "falsos_positivos": 0.8689618361355751
+   },
+   ">65%": {
+    "casos": 8869,
+    "hospitalizados": 0.7685195625211411,
+    "error": 0.22640658473334085,
+    "falsos_negativos": 0.0035211267605633756,
+    "falsos_positivos": 0.9663906478324403
+   }
+  },
+  "edad_grupo": {
+   "<1": {
+    "casos": 1725,
+    "hospitalizados": 0.4846376811594203,
+    "error": 0.3269565217391304,
+    "falsos_negativos": 0.14593301435406703,
+    "falsos_positivos": 0.49718785151856015
+   },
+   "1-4": {
+    "casos": 8414,
+    "hospitalizados": 0.36308533396719755,
+    "error": 0.3130496791062515,
+    "falsos_negativos": 0.2543371522094926,
+    "falsos_positivos": 0.34651987311065496
+   },
+   "5-12": {
+    "casos": 32284,
+    "hospitalizados": 0.3974414570685169,
+    "error": 0.33415933589394126,
+    "falsos_negativos": 0.21175278622087135,
+    "falsos_positivos": 0.4148974451241454
+   },
+   "13-17": {
+    "casos": 19043,
+    "hospitalizados": 0.4471459328887255,
+    "error": 0.367641653100877,
+    "falsos_negativos": 0.15502055196711684,
+    "falsos_positivos": 0.5396086626139818
+   },
+   "18-29": {
+    "casos": 22496,
+    "hospitalizados": 0.3725106685633001,
+    "error": 0.3490398293029872,
+    "falsos_negativos": 0.23114558472553703,
+    "falsos_positivos": 0.41902805327288184
+   },
+   "30-49": {
+    "casos": 18819,
+    "hospitalizados": 0.309633880652532,
+    "error": 0.3171263085179871,
+    "falsos_negativos": 0.3317315943023854,
+    "falsos_positivos": 0.31057573891625617
+   },
+   "50-69": {
+    "casos": 9810,
+    "hospitalizados": 0.35759429153924566,
+    "error": 0.3470948012232416,
+    "falsos_negativos": 0.23916761687571264,
+    "falsos_positivos": 0.4071723262456363
+   },
+   "70+": {
+    "casos": 3620,
+    "hospitalizados": 0.47430939226519336,
+    "error": 0.37044198895027625,
+    "falsos_negativos": 0.10483401281304605,
+    "falsos_positivos": 0.6100893326326853
+   }
+  },
+  "TIP_CAS": {
+   "2": {
+    "casos": 70529,
+    "hospitalizados": 0.35841994073359895,
+    "error": 0.3234414212593401,
+    "falsos_negativos": 0.2529767791447447,
+    "falsos_positivos": 0.36280662983425416
+   },
+   "3": {
+    "casos": 45120,
+    "hospitalizados": 0.42624113475177305,
+    "error": 0.36748670212765955,
+    "falsos_negativos": 0.17590474209650586,
+    "falsos_positivos": 0.5098114956736712
+   },
+   "5": {
+    "casos": 566,
+    "hospitalizados": 0.284452296819788,
+    "error": 0.2862190812720848,
+    "falsos_negativos": 0.2981366459627329,
+    "falsos_positivos": 0.2814814814814815
+   }
+  },
+  "ANO": {
+   "2022.0": {
+    "casos": 12627,
+    "hospitalizados": 0.5221351073097331,
+    "error": 0.3560624059554922,
+    "falsos_negativos": 0.0740178977703625,
+    "falsos_positivos": 0.6642359960225389
+   },
+   "2023.0": {
+    "casos": 22737,
+    "hospitalizados": 0.4460131063904649,
+    "error": 0.36702291419272554,
+    "falsos_negativos": 0.14988659895473821,
+    "falsos_positivos": 0.541838678945697
+   },
+   "2024.0": {
+    "casos": 58684,
+    "hospitalizados": 0.33584963533501466,
+    "error": 0.33240747052007363,
+    "falsos_negativos": 0.294890659089756,
+    "falsos_positivos": 0.3513790891597178
+   },
+   "2025.0": {
+    "casos": 22167,
+    "hospitalizados": 0.3712275003383408,
+    "error": 0.3251229304822484,
+    "falsos_negativos": 0.24377202576254708,
+    "falsos_positivos": 0.3731525326445688
+   }
+  }
+ },
+ "calibracion": {
+  "(0.0, 0.2]": {
+   "casos": 17582,
+   "predicho": 0.11520980381341504,
+   "observado": 0.08906836537367763
+  },
+  "(0.2, 0.3]": {
+   "casos": 13107,
+   "predicho": 0.2517594512469414,
+   "observado": 0.18234531166552223
+  },
+  "(0.3, 0.4]": {
+   "casos": 15731,
+   "predicho": 0.35113954163858746,
+   "observado": 0.2650816858432395
+  },
+  "(0.4, 0.5]": {
+   "casos": 17664,
+   "predicho": 0.450343439356298,
+   "observado": 0.35105298913043476
+  },
+  "(0.5, 0.6]": {
+   "casos": 17066,
+   "predicho": 0.549297501344831,
+   "observado": 0.4395288878471815
+  },
+  "(0.6, 0.7]": {
+   "casos": 14863,
+   "predicho": 0.648670980726701,
+   "observado": 0.5349525667765592
+  },
+  "(0.7, 0.8]": {
+   "casos": 10380,
+   "predicho": 0.7457286050155512,
+   "observado": 0.6520231213872832
+  },
+  "(0.8, 1.0]": {
+   "casos": 9822,
+   "predicho": 0.8841247150761556,
+   "observado": 0.8272245978415801
+  }
+ },
+ "perfil_fn": {
+  "Detectado (VP)": {
+   "casos": 34846.0,
+   "edad_mediana": 15.0,
+   "menor_18_%": 58.259197612351485,
+   "cabecera_%": 79.67055042185616,
+   "contributivo_%": 31.65643115422143,
+   "confirmado_laboratorio_%": 45.48298226482236,
+   "estrato_3_a_6_%": 10.021236296848993,
+   "tasa_mediana_municipio_%": 47.88418708240535
+  },
+  "No detectado (FN)": {
+   "casos": 9826.0,
+   "edad_mediana": 17.0,
+   "menor_18_%": 50.23407286790149,
+   "cabecera_%": 84.21534703846937,
+   "contributivo_%": 53.10400976999796,
+   "confirmado_laboratorio_%": 34.42906574394463,
+   "estrato_3_a_6_%": 22.023203745165887,
+   "tasa_mediana_municipio_%": 30.81203007518797
+  }
+ },
+ "equidad": [
+  {
+   "atributo": "Sexo",
+   "grupo": "Hombre",
+   "casos": 236299,
+   "hospitalizados": 0.38297242053500014,
+   "auc": 0.760473526648104,
+   "recall": 0.7816313186412888,
+   "fpr": 0.41649578506538915,
+   "precision": 0.5380690880651009,
+   "auc_sd": 0.0027329876412912975,
+   "recall_sd": 0.0028096945808455233,
+   "fpr_sd": 0.0026670580174713446,
+   "precision_sd": 0.0017239525475548877
+  },
+  {
+   "atributo": "Sexo",
+   "grupo": "Mujer",
+   "casos": 228557,
+   "hospitalizados": 0.38586435768757904,
+   "auc": 0.7646285851164338,
+   "recall": 0.7872499340233503,
+   "fpr": 0.4146495367829293,
+   "precision": 0.5439901315631691,
+   "auc_sd": 0.0020600957623641224,
+   "recall_sd": 0.0025221366124341957,
+   "fpr_sd": 0.0037850951290798766,
+   "precision_sd": 0.0028643842132796736
+  },
+  {
+   "atributo": "Área",
+   "grupo": "Cabecera (urbano)",
+   "casos": 382631,
+   "hospitalizados": 0.3770577919718998,
+   "auc": 0.7588027272478716,
+   "recall": 0.7750058959020604,
+   "fpr": 0.41027063090098065,
+   "precision": 0.533452310932835,
+   "auc_sd": 0.0011794330487564344,
+   "recall_sd": 0.0013993417253330158,
+   "fpr_sd": 0.0025161129726560512,
+   "precision_sd": 0.0021441064432554295
+  },
+  {
+   "atributo": "Área",
+   "grupo": "Centro poblado",
+   "casos": 31222,
+   "hospitalizados": 0.4156684389212735,
+   "auc": 0.7933747357470142,
+   "recall": 0.8177210376608107,
+   "fpr": 0.4062718788795556,
+   "precision": 0.5887410194533069,
+   "auc_sd": 0.004902916969076723,
+   "recall_sd": 0.008014887078339313,
+   "fpr_sd": 0.003348906561099987,
+   "precision_sd": 0.003798518686074411
+  },
+  {
+   "atributo": "Área",
+   "grupo": "Rural disperso",
+   "casos": 51003,
+   "hospitalizados": 0.42028900260768975,
+   "auc": 0.7651958185307486,
+   "recall": 0.8275293955451865,
+   "fpr": 0.4642047814429199,
+   "precision": 0.5637874130089277,
+   "auc_sd": 0.0051716196968403984,
+   "recall_sd": 0.0082093974174177,
+   "fpr_sd": 0.007251574958044579,
+   "precision_sd": 0.0035413069712660946
+  },
+  {
+   "atributo": "Estrato",
+   "grupo": "1",
+   "casos": 209226,
+   "hospitalizados": 0.4185569671073385,
+   "auc": 0.7834032417061783,
+   "recall": 0.83545725903281,
+   "fpr": 0.44474019002939646,
+   "precision": 0.5748934687077012,
+   "auc_sd": 0.0036520793280825498,
+   "recall_sd": 0.003995020566247624,
+   "fpr_sd": 0.006293515815851843,
+   "precision_sd": 0.0042479622605354
+  },
+  {
+   "atributo": "Estrato",
+   "grupo": "2",
+   "casos": 161785,
+   "hospitalizados": 0.38187718268071824,
+   "auc": 0.7441585746518287,
+   "recall": 0.7893364928619077,
+   "fpr": 0.44823730159297925,
+   "precision": 0.5210611542252429,
+   "auc_sd": 0.0026662339337383124,
+   "recall_sd": 0.004281573536768953,
+   "fpr_sd": 0.0034302337215076353,
+   "precision_sd": 0.003626063677629913
+  },
+  {
+   "atributo": "Estrato",
+   "grupo": "3",
+   "casos": 58408,
+   "hospitalizados": 0.32091494315847147,
+   "auc": 0.7061913278195018,
+   "recall": 0.6341650766147544,
+   "fpr": 0.3425059416491713,
+   "precision": 0.4666662676777243,
+   "auc_sd": 0.0027707800319229934,
+   "recall_sd": 0.008278017089598263,
+   "fpr_sd": 0.0072100904142263075,
+   "precision_sd": 0.0074078635487224145
+  },
+  {
+   "atributo": "Estrato",
+   "grupo": "4 a 6",
+   "casos": 16628,
+   "hospitalizados": 0.2572768823670917,
+   "auc": 0.7041876830532916,
+   "recall": 0.4682989860588151,
+   "fpr": 0.21478751484297193,
+   "precision": 0.4300629841211009,
+   "auc_sd": 0.012163380705462763,
+   "recall_sd": 0.023980041552129773,
+   "fpr_sd": 0.006388019915980562,
+   "precision_sd": 0.010408616734876192
+  },
+  {
+   "atributo": "Estrato",
+   "grupo": "Sin dato",
+   "casos": 18809,
+   "hospitalizados": 0.33553086288478917,
+   "auc": 0.7688963178293845,
+   "recall": 0.6880494300583508,
+   "fpr": 0.3007563470006849,
+   "precision": 0.5359357565017188,
+   "auc_sd": 0.006074129278766902,
+   "recall_sd": 0.013229796152981973,
+   "fpr_sd": 0.003945963464080837,
+   "precision_sd": 0.010606541424769595
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "Contributivo",
+   "casos": 201483,
+   "hospitalizados": 0.32126779926842464,
+   "auc": 0.7332749959123414,
+   "recall": 0.6753627948547665,
+   "fpr": 0.338666097388641,
+   "precision": 0.48557755943738307,
+   "auc_sd": 0.0019842853006424195,
+   "recall_sd": 0.0029269199910115697,
+   "fpr_sd": 0.0026551131227991473,
+   "precision_sd": 0.0027016577675329704
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "Especial",
+   "casos": 2203,
+   "hospitalizados": 0.3704039945528824,
+   "auc": 0.7127189832418275,
+   "recall": 0.7227545998663738,
+   "fpr": 0.42344100743381324,
+   "precision": 0.5004977211783936,
+   "auc_sd": 0.016439050717361268,
+   "recall_sd": 0.026018758130858067,
+   "fpr_sd": 0.01676040313319743,
+   "precision_sd": 0.015869171462589798
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "Excepción",
+   "casos": 19137,
+   "hospitalizados": 0.3956210482311752,
+   "auc": 0.7151585566885429,
+   "recall": 0.7694529865256544,
+   "fpr": 0.47681980544351293,
+   "precision": 0.5136701780450401,
+   "auc_sd": 0.006594156051316637,
+   "recall_sd": 0.006324626312093905,
+   "fpr_sd": 0.011542547352523367,
+   "precision_sd": 0.010006884978806103
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "Indeterminado",
+   "casos": 1493,
+   "hospitalizados": 0.40053583389149366,
+   "auc": 0.7454787670952365,
+   "recall": 0.796905407182412,
+   "fpr": 0.45883993300092474,
+   "precision": 0.5372104492871387,
+   "auc_sd": 0.024370923812545797,
+   "recall_sd": 0.03996903803107521,
+   "fpr_sd": 0.041662312072286815,
+   "precision_sd": 0.060288325386222134
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "No asegurado",
+   "casos": 5472,
+   "hospitalizados": 0.4236111111111111,
+   "auc": 0.7969134735920422,
+   "recall": 0.823798759806824,
+   "fpr": 0.40820460171597384,
+   "precision": 0.597141674768652,
+   "auc_sd": 0.00976871175922397,
+   "recall_sd": 0.014708395052447,
+   "fpr_sd": 0.019585412135250363,
+   "precision_sd": 0.0230956522370101
+  },
+  {
+   "atributo": "Régimen",
+   "grupo": "Subsidiado",
+   "casos": 235068,
+   "hospitalizados": 0.43670342198853096,
+   "auc": 0.775001890074393,
+   "recall": 0.8537759965973816,
+   "fpr": 0.4894590040108328,
+   "precision": 0.5748961543471895,
+   "auc_sd": 0.0029686837152212877,
+   "recall_sd": 0.0043062347587946,
+   "fpr_sd": 0.0061235602333470345,
+   "precision_sd": 0.003184389582904104
+  },
+  {
+   "atributo": "Etnia",
+   "grupo": "Afrodescendiente",
+   "casos": 15683,
+   "hospitalizados": 0.29758337052859785,
+   "auc": 0.8376628494942715,
+   "recall": 0.7671536065542233,
+   "fpr": 0.24687068984035462,
+   "precision": 0.5685201269372249,
+   "auc_sd": 0.0038745339534690657,
+   "recall_sd": 0.014503009169187855,
+   "fpr_sd": 0.010586870460636083,
+   "precision_sd": 0.008544536163898395
+  },
+  {
+   "atributo": "Etnia",
+   "grupo": "Indígena",
+   "casos": 7091,
+   "hospitalizados": 0.4799041037935411,
+   "auc": 0.8076469929739428,
+   "recall": 0.8609595767886828,
+   "fpr": 0.43521667359655136,
+   "precision": 0.6462174272095554,
+   "auc_sd": 0.01203437310388615,
+   "recall_sd": 0.012164210255881214,
+   "fpr_sd": 0.02973806541568901,
+   "precision_sd": 0.021113477549638653
+  },
+  {
+   "atributo": "Etnia",
+   "grupo": "Sin pertenencia étnica",
+   "casos": 441211,
+   "hospitalizados": 0.3860397859527528,
+   "auc": 0.7581193530250242,
+   "recall": 0.7835314838744399,
+   "fpr": 0.42244533505881554,
+   "precision": 0.538367092687363,
+   "auc_sd": 0.001509186224474201,
+   "recall_sd": 0.0019088750862698042,
+   "fpr_sd": 0.0022035765080531985,
+   "precision_sd": 0.0014433475530549408
+  },
+  {
+   "atributo": "Edad",
+   "grupo": "0-4",
+   "casos": 40310,
+   "hospitalizados": 0.38633093525179857,
+   "auc": 0.7852449584064142,
+   "recall": 0.7797920517606294,
+   "fpr": 0.36909431397842146,
+   "precision": 0.5708000743611967,
+   "auc_sd": 0.005273865804185476,
+   "recall_sd": 0.010967968125575243,
+   "fpr_sd": 0.0023049774442456664,
+   "precision_sd": 0.003673386257358517
+  },
+  {
+   "atributo": "Edad",
+   "grupo": "18-59",
+   "casos": 189453,
+   "hospitalizados": 0.3437316907095691,
+   "auc": 0.7557825732659349,
+   "recall": 0.7342320585726358,
+   "fpr": 0.36289677353124106,
+   "precision": 0.5144950387508334,
+   "auc_sd": 0.0013244011163289283,
+   "recall_sd": 0.003733201424403791,
+   "fpr_sd": 0.0023079601947272425,
+   "precision_sd": 0.0026198813823825745
+  },
+  {
+   "atributo": "Edad",
+   "grupo": "5-17",
+   "casos": 204397,
+   "hospitalizados": 0.41524582063337523,
+   "auc": 0.7635359575509806,
+   "recall": 0.8172469938005935,
+   "fpr": 0.46476844413487506,
+   "precision": 0.5553054269041436,
+   "auc_sd": 0.002655709296783601,
+   "recall_sd": 0.002158630496968099,
+   "fpr_sd": 0.005497888429685108,
+   "precision_sd": 0.0036753749006287395
+  },
+  {
+   "atributo": "Edad",
+   "grupo": "60+",
+   "casos": 30679,
+   "hospitalizados": 0.4273933309429903,
+   "auc": 0.7327308271746041,
+   "recall": 0.8265760475743203,
+   "fpr": 0.5192696527736589,
+   "precision": 0.5429912200361169,
+   "auc_sd": 0.00391554609049375,
+   "recall_sd": 0.007221357082652061,
+   "fpr_sd": 0.00594701130397647,
+   "precision_sd": 0.005323358668183259
+  },
+  {
+   "atributo": "Migrante",
+   "grupo": "No",
+   "casos": 459936,
+   "hospitalizados": 0.38330767758992557,
+   "auc": 0.7619035397956504,
+   "recall": 0.7831271641350578,
+   "fpr": 0.41494241784764635,
+   "precision": 0.5398254806983379,
+   "auc_sd": 0.0016324132567980243,
+   "recall_sd": 0.0017766022143654355,
+   "fpr_sd": 0.002723658103311726,
+   "precision_sd": 0.001795279854690116
+  },
+  {
+   "atributo": "Migrante",
+   "grupo": "Sí",
+   "casos": 4920,
+   "hospitalizados": 0.48597560975609755,
+   "auc": 0.8007069899025229,
+   "recall": 0.8782810716015721,
+   "fpr": 0.488066730652214,
+   "precision": 0.6299259399805499,
+   "auc_sd": 0.018316141187028803,
+   "recall_sd": 0.02280673106788025,
+   "fpr_sd": 0.014633085367335761,
+   "precision_sd": 0.009585468655418046
+  }
+ ],
+ "brechas": {
+  "Edad": {
+   "brecha_recall": 0.0923439890016845,
+   "brecha_auc": 0.052514131231810035,
+   "brecha_fpr": 0.15637287924241783
+  },
+  "Estrato": {
+   "brecha_recall": 0.3671582729739949,
+   "brecha_auc": 0.07921555865288665,
+   "brecha_fpr": 0.23344978675000733
+  },
+  "Etnia": {
+   "brecha_recall": 0.09380597023445958,
+   "brecha_auc": 0.0795434964692473,
+   "brecha_fpr": 0.18834598375619674
+  },
+  "Migrante": {
+   "brecha_recall": 0.09515390746651431,
+   "brecha_auc": 0.03880345010687247,
+   "brecha_fpr": 0.07312431280456766
+  },
+  "Régimen": {
+   "brecha_recall": 0.1784132017426151,
+   "brecha_auc": 0.08419449035021476,
+   "brecha_fpr": 0.1507929066221918
+  },
+  "Sexo": {
+   "brecha_recall": 0.0056186153820615425,
+   "brecha_auc": 0.004155058468329864,
+   "brecha_fpr": 0.001846248282459828
+  },
+  "Área": {
+   "brecha_recall": 0.05252349964312608,
+   "brecha_auc": 0.03457200849914266,
+   "brecha_fpr": 0.05793290256336425
+  }
+ },
+ "recall_oof": 0.7844007431948424,
+ "fpr_oof": 0.41558804618266193,
+ "umbral_regimen": {
+  "Contributivo": 0.3598647478725654,
+  "Especial": 0.3849554662190016,
+  "Excepción": 0.41887958100027384,
+  "Indeterminado": 0.44320104616214034,
+  "No asegurado": 0.466949051347221,
+  "Subsidiado": 0.4936077761010638
+ },
+ "mitigacion": {
+  "Umbral único": {
+   "recall_Régimen": {
+    "Contributivo": 0.678872546002831,
+    "Excepción": 0.7675507020280812,
+    "No asegurado": 0.7982142857142858,
+    "Subsidiado": 0.8453958944281524
+   },
+   "recall_Estrato": {
+    "1": 0.8270297299754523,
+    "2": 0.7806881386625275,
+    "3": 0.6460254721124287,
+    "4 a 6": 0.49909255898366606
+   },
+   "recall_Área": {
+    "Cabecera (urbano)": 0.7703748924716264,
+    "Centro poblado": 0.8083255669462566,
+    "Rural disperso": 0.8275480059084195
+   },
+   "recall_Etnia": {
+    "Afrodescendiente": 0.7350993377483444,
+    "Indígena": 0.8656361474435196,
+    "Sin pertenencia étnica": 0.7796940717592049
+   },
+   "recall_Edad": {
+    "0-4": 0.7689539964019533,
+    "18-59": 0.7273915478931973,
+    "5-17": 0.8108779162372342,
+    "60+": 0.8487369985141159
+   },
+   "recall_Sexo": {
+    "Hombre": 0.7794665148263327,
+    "Mujer": 0.7806419120003663
+   },
+   "auc": 0.7604976988486937,
+   "recall": 0.7800411891117478,
+   "precision": 0.539620596205962,
+   "fpr": 0.41554030443229945,
+   "brecha_Régimen": 0.16652334842532146,
+   "brecha_Estrato": 0.32793717099178626,
+   "brecha_Área": 0.0571731134367931,
+   "brecha_Etnia": 0.13053680969517523,
+   "brecha_Edad": 0.12134545062091862,
+   "brecha_Sexo": 0.0011753971740335878
+  },
+  "Sin variables sensibles": {
+   "recall_Régimen": {
+    "Contributivo": 0.7465690196319773,
+    "Excepción": 0.782111284451378,
+    "No asegurado": 0.8375,
+    "Subsidiado": 0.8144672531769306
+   },
+   "recall_Estrato": {
+    "1": 0.8298936266933358,
+    "2": 0.7588280946837408,
+    "3": 0.7165129556433905,
+    "4 a 6": 0.7767695099818511
+   },
+   "recall_Área": {
+    "Cabecera (urbano)": 0.7783111801759303,
+    "Centro poblado": 0.8204411307859584,
+    "Rural disperso": 0.8330871491875923
+   },
+   "recall_Etnia": {
+    "Afrodescendiente": 0.7698675496688742,
+    "Indígena": 0.8668252080856124,
+    "Sin pertenencia étnica": 0.7869310839070467
+   },
+   "recall_Edad": {
+    "0-4": 0.7663839629915189,
+    "18-59": 0.7365407356693845,
+    "5-17": 0.8221212405134452,
+    "60+": 0.8421991084695394
+   },
+   "recall_Sexo": {
+    "Hombre": 0.7936139459506811,
+    "Mujer": 0.7821070463806602
+   },
+   "auc": 0.7449603054584921,
+   "recall": 0.7879880014326648,
+   "precision": 0.5222932771488346,
+   "fpr": 0.4500230630529891,
+   "brecha_Régimen": 0.09093098036802272,
+   "brecha_Estrato": 0.11338067104994531,
+   "brecha_Área": 0.05477596901166204,
+   "brecha_Etnia": 0.0969576584167382,
+   "brecha_Edad": 0.10565837280015489,
+   "brecha_Sexo": 0.011506899570020934
+  },
+  "Umbral por régimen": {
+   "recall_Régimen": {
+    "Contributivo": 0.7895870515108622,
+    "Excepción": 0.781591263650546,
+    "No asegurado": 0.7589285714285714,
+    "Subsidiado": 0.7764222873900293
+   },
+   "recall_Estrato": {
+    "1": 0.7941176470588235,
+    "2": 0.7944638468503428,
+    "3": 0.732981993851559,
+    "4 a 6": 0.6415607985480943
+   },
+   "recall_Área": {
+    "Cabecera (urbano)": 0.7790049116186142,
+    "Centro poblado": 0.7909288598943771,
+    "Rural disperso": 0.7904357459379616
+   },
+   "recall_Etnia": {
+    "Afrodescendiente": 0.7177152317880795,
+    "Indígena": 0.8335315101070154,
+    "Sin pertenencia étnica": 0.7821142414060481
+   },
+   "recall_Edad": {
+    "0-4": 0.7494217424826523,
+    "18-59": 0.74183108234269,
+    "5-17": 0.8060995034198445,
+    "60+": 0.8487369985141159
+   },
+   "recall_Sexo": {
+    "Hombre": 0.7780649117428058,
+    "Mujer": 0.7845794606474062
+   },
+   "auc": 0.7604976988486937,
+   "recall": 0.78125,
+   "precision": 0.5307339030992427,
+   "fpr": 0.4313210237200006,
+   "brecha_Régimen": 0.030658480082290773,
+   "brecha_Estrato": 0.15290304830224843,
+   "brecha_Área": 0.01192394827576293,
+   "brecha_Etnia": 0.11581627831893593,
+   "brecha_Edad": 0.10690591617142586,
+   "brecha_Sexo": 0.006514548904600459
+  }
+ },
+ "recall_regimen_por_banda": {
+  "Contributivo": {
+   "35-50%": 0.7345507122201992,
+   "<35%": 0.4923534269199009,
+   ">50%": 0.9564666370952412
+  },
+  "Especial": {
+   "35-50%": 0.7363636363636363,
+   "<35%": 0.5327380952380952,
+   ">50%": 0.9576923076923077
+  },
+  "Excepción": {
+   "35-50%": 0.8231292517006803,
+   "<35%": 0.47711571675302245,
+   ">50%": 0.9590079228384429
+  },
+  "Indeterminado": {
+   "35-50%": 0.8536585365853658,
+   "<35%": 0.4779874213836478,
+   ">50%": 0.9658119658119658
+  },
+  "No asegurado": {
+   "35-50%": 0.8561643835616438,
+   "<35%": 0.4619771863117871,
+   ">50%": 0.9811676082862524
+  },
+  "Subsidiado": {
+   "35-50%": 0.9113878491217967,
+   "<35%": 0.5893004681905811,
+   ">50%": 0.9864914999017961
+  }
+ },
+ "recall_estrato_por_banda": {
+  "1": {
+   "35-50%": 0.8680250490700065,
+   "<35%": 0.4978099497441099,
+   ">50%": 0.9843995863867284
+  },
+  "2": {
+   "35-50%": 0.8635785905945488,
+   "<35%": 0.5947679537165137,
+   ">50%": 0.9729713532302529
+  },
+  "3": {
+   "35-50%": 0.6781930841495103,
+   "<35%": 0.5487316421895861,
+   ">50%": 0.9289704708699122
+  },
+  "4 a 6": {
+   "35-50%": 0.5877788554801164,
+   "<35%": 0.3815972222222222,
+   ">50%": 0.8147138964577657
+  },
+  "Sin dato": {
+   "35-50%": 0.789922480620155,
+   "<35%": 0.4592074592074592,
+   ">50%": 0.9638255698711595
+  }
+ }
+}

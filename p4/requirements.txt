@@ -1,0 +1,10 @@
+# Versiones con las que se generaron los resultados del artículo (Python 3.11 o superior)
+numpy>=2.0
+pandas>=3.0,<4
+pyarrow>=14
+scipy>=1.13
+scikit-learn>=1.9,<1.10
+matplotlib>=3.9,<4
+notebook
+ipykernel
+nbconvert

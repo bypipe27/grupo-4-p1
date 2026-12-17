@@ -1,0 +1,97 @@
+bhatt:
+  type: article
+  title: The global distribution and burden of dengue
+  author: ["Bhatt, Samir", "Gething, Peter W.", "Brady, Oliver J.", "Messina, Jane P.", "Farlow, Andrew W.", "Moyes, Catherine L.", "Drake, John M.", "Brownstein, John S."]
+  date: 2013
+  page-range: 504-507
+  serial-number: { doi: 10.1038/nature12060 }
+  parent: { type: periodical, title: Nature, volume: 496, issue: 7446 }
+ins:
+  type: report
+  title: "Informe de evento 2023: Dengue"
+  author: ["Rodríguez Reyes, Andrea Jineth", "Pachón Melo, Héctor Eduardo", "Pardo Herrera, Lissethe Carolina", "Gómez Rangel, Sergio Yebrail", "Castillo Morales, Ruth Mariela"]
+  publisher: Instituto Nacional de Salud
+  location: Bogotá, Colombia
+  date: 2024
+  serial-number: { doi: 10.33610/infoeventos.4.1 }
+sivigila:
+  type: web
+  title: "Sistema Nacional de Vigilancia en Salud Pública (Sivigila): microdatos de dengue, 2022-2025"
+  author: { name: Instituto Nacional de Salud }
+  url: https://portalsivigila.ins.gov.co
+zhao:
+  type: article
+  title: "Machine learning and dengue forecasting: Comparing random forests and artificial neural networks for predicting dengue burden at national and sub-national scales in Colombia"
+  author: ["Zhao, Naizhuo", "Charland, Katia", "Carabali, Mabel", "Nsoesie, Elaine O.", "Maheu-Giroux, Mathieu", "Rees, Erin", "Yuan, Mengru", "Garcia Balaguera, Cesar", "Jaramillo Ramirez, Gloria", "Zinszer, Kate"]
+  date: 2020
+  page-range: e0008056
+  serial-number: { doi: 10.1371/journal.pntd.0008056 }
+  parent: { type: periodical, title: PLOS Neglected Tropical Diseases, volume: 14, issue: 9 }
+velasco:
+  type: article
+  title: Integrating machine learning and time-to-event models to explain and predict risk of hospitalization due to dengue in Colombia
+  author: ["Velasco, Henry", "Ortiz, Santiago", "Catano-Lopez, Alexandra", "Castro, Cecilia", "Martin-Barreiro, Carlos", "Leiva, Victor"]
+  date: 2025
+  page-range: "38847"
+  serial-number: { doi: 10.1038/s41598-025-22681-0 }
+  parent: { type: periodical, title: Scientific Reports, volume: 15, issue: 1 }
+crisp:
+  type: article
+  title: "CRISP-DM: Towards a standard process model for data mining"
+  author: ["Wirth, Rüdiger", "Hipp, Jochen"]
+  date: 2000
+  page-range: 29-39
+  parent: { type: proceedings, title: "Proceedings of the 4th International Conference on the Practical Applications of Knowledge Discovery and Data Mining" }
+kaufman:
+  type: article
+  title: "Leakage in data mining: Formulation, detection, and avoidance"
+  author: ["Kaufman, Shachar", "Rosset, Saharon", "Perlich, Claudia", "Stitelman, Ori"]
+  date: 2012
+  page-range: 1-21
+  serial-number: { doi: 10.1145/2382577.2382579 }
+  parent: { type: periodical, title: ACM Transactions on Knowledge Discovery from Data, volume: 6, issue: 4 }
+sklearn:
+  type: article
+  title: "Scikit-learn: Machine learning in Python"
+  author: ["Pedregosa, Fabian", "Varoquaux, Gaël", "Gramfort, Alexandre", "Michel, Vincent", "Thirion, Bertrand", "Grisel, Olivier", "Blondel, Mathieu"]
+  date: 2011
+  page-range: 2825-2830
+  parent: { type: periodical, title: Journal of Machine Learning Research, volume: 12 }
+micci:
+  type: article
+  title: A preprocessing scheme for high-cardinality categorical attributes in classification and prediction problems
+  author: "Micci-Barreca, Daniele"
+  date: 2001
+  page-range: 27-32
+  serial-number: { doi: 10.1145/507533.507538 }
+  parent: { type: periodical, title: ACM SIGKDD Explorations Newsletter, volume: 3, issue: 1 }
+breiman:
+  type: article
+  title: Random forests
+  author: "Breiman, Leo"
+  date: 2001
+  page-range: 5-32
+  serial-number: { doi: "10.1023/A:1010933404324" }
+  parent: { type: periodical, title: Machine Learning, volume: 45, issue: 1 }
+friedman:
+  type: article
+  title: "Greedy function approximation: A gradient boosting machine"
+  author: "Friedman, Jerome H."
+  date: 2001
+  page-range: 1189-1232
+  serial-number: { doi: 10.1214/aos/1013203451 }
+  parent: { type: periodical, title: The Annals of Statistics, volume: 29, issue: 5 }
+hardt:
+  type: article
+  title: Equality of opportunity in supervised learning
+  author: ["Hardt, Moritz", "Price, Eric", "Srebro, Nathan"]
+  date: 2016
+  page-range: 3315-3323
+  parent: { type: proceedings, title: Advances in Neural Information Processing Systems, volume: 29 }
+cawley:
+  type: article
+  title: On over-fitting in model selection and subsequent selection bias in performance evaluation
+  author: ["Cawley, Gavin C.", "Talbot, Nicola L. C."]
+  date: 2010
+  page-range: 2079-2107
+  parent: { type: periodical, title: Journal of Machine Learning Research, volume: 11 }
